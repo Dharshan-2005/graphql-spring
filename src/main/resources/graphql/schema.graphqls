@@ -1,0 +1,22 @@
+# define the schema
+type Player{
+  id:Int
+    name:String
+    team:Team
+}
+enum Team{
+    CSK
+    GT
+    MI
+    RCB
+}
+
+type Query{
+    findAll:[Player],
+    findOne(id:Int):Player
+}
+
+type Mutation{
+    update(id:Int,name:String,team:Team):String
+    delete(id:Int):String
+}
